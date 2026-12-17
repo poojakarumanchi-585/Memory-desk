@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MemoryDesk AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <h2>🤖 MemoryDesk AI</h2>
+
+    <button id="newChat">＋ New Chat</button>
+    <button id="chatNav">▣ Chat</button>
+    <button id="memoryNav">◇ AI Memory</button>
+    <button id="historyNav">◷ History</button>
+
+    <h4>Recent Conversations</h4>
+    <div id="historyList"></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="sidebarToggle" aria-label="Toggle sidebar">☰</button>
+      <h3>MemoryDesk AI</h3>
+      <button id="shareBtn">↗ Share</button>
+    </header>
+
+    <section class="content" id="content">
+      <div id="welcome" class="welcome">
+        <h1>How can I help you today?</h1>
+        <p>Your intelligent customer support assistant.</p>
+
+        <div class="cards">
+          <button data-prompt="I need help with my order">📦 Order Support</button>
+          <button data-prompt="I need a refund">💳 Billing Support</button>
+          <button data-prompt="I have a technical problem">🛠 Technical Support</button>
+          <button data-prompt="I need account help">👤 Account Support</button>
+        </div>
+      </div>
+
+      <div id="chatMessages"></div>
+    </section>
+    
+
+    <form id="chatForm">
+      <input id="messageInput" placeholder="Message MemoryDesk AI..." autocomplete="off">
+      <button type="submit">➤</button>
+
+    </form>
+    <p class="safety-note">
+      ⚠️ MemoryDesk AI can make mistakes. Don't share OTPs,
+      passwords, PINs, or other sensitive details.
+    </p>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
